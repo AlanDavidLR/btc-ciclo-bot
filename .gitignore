@@ -1,0 +1,8 @@
+config.json
+estado_papel.json
+*.tmp
+__pycache__/
+.venv/
+*.pyc
+.env
+.pytest_cache/

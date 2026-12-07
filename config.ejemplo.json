@@ -1,0 +1,9 @@
+{
+  "ciclo_bot_activo": true,
+  "ciclo_bot_simbolo": "BTCUSDT",
+  "ciclo_capital_usdt": 1000.0,
+  "ciclo_intervalo_min": 60,
+  "ciclo_niveles": [-0.30, -0.40, -0.50, -0.60],
+  "ciclo_trailing": 0.30,
+  "ciclo_ganancia_min": 0.5
+}
